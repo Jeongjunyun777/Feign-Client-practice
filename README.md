@@ -152,3 +152,4 @@ GitHub API → 404 응답
     → ErrorDecoder가 예외로 변환
         → GlobalExceptionHandler가 클라이언트에게 응답
 ```
+.
